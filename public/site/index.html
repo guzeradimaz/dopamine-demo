@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dopamine studio - косметология и массаж на Притыцкого (демо-концепт)</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Dopamine studio, Минск, ул. Притыцкого 2к2: косметология и массаж. Цены, онлайн-запись, адрес. Демо-концепт сайта.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dopamine studio - косметология и массаж на Притыцкого">
+<meta property="og:description" content="Демо-концепт сайта: прайс, онлайн-запись, вопросы в бот.">
+<meta property="og:image" content="https://guzerchuk.site/demo/dopamine/img/og.jpg">
+<meta property="og:url" content="https://guzerchuk.site/demo/dopamine/site/">
+<meta name="theme-color" content="#F8F4F2">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C8325F'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23FFF' font-family='Arial' font-weight='700'%3ED%3C/text%3E%3C/svg%3E">
+<script>
+  // Ссылки сайта. BOOKING_URL - их YClients. ASK_URL - бот-помощник (в продакшене: https://t.me/<имя_бота>).
+  const BOOKING_URL = "https://n1108761.yclients.ru/";
+  const ASK_URL = "../bot/";
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 16px/1.5 var(--font);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--font-head);font-weight:500;letter-spacing:-.02em;line-height:1.15}
+h2{font-size:26px;margin-bottom:6px}
+.sub{color:var(--text2);font-size:15px}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+.btn{transition:background .15s,border-color .15s}
+.btn:hover{background:var(--accent-2)}
+.btn.ghost:hover{background:var(--surface);border-color:var(--accent)}
+.btn svg{width:19px;height:19px;flex:none}
+.ico{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* demo ribbon */
+.demo{background:var(--text);color:#fff;font-size:12.5px;text-align:center;padding:7px var(--pad)}
+.demo b{display:inline-block;background:var(--accent);color:#fff;border-radius:6px;padding:2px 7px;margin-right:6px;font-weight:700}
+.demo a{color:#F6C2D2}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(248,244,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.logo{text-decoration:none;font:600 17px/1 var(--font-head);letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+nav{display:none;gap:22px;font-size:14px;color:var(--text2)}
+nav a{text-decoration:none}
+nav a:hover{color:var(--accent)}
+.bar .btn{width:auto;height:40px;padding:0 16px;font-size:14px;border-radius:11px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .ph{position:absolute;inset:0;background:url(../img/hero.jpg) 50% 28%/cover no-repeat}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(248,244,242,.15) 0%,rgba(248,244,242,.55) 45%,var(--bg) 88%)}
+.hero .wrap{position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding-top:140px;padding-bottom:32px}
+.badge{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--text2)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:30px;margin:14px 0 10px;max-width:760px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .acts{display:grid;gap:10px;margin-top:22px;max-width:520px}
+.rate{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;color:var(--text2)}
+.rate b{color:var(--text)}
+.rate svg{width:16px;height:16px;fill:var(--accent)}
+
+/* prices */
+.cats{display:grid;gap:12px;margin-top:20px}
+.cat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.cat h3{font-size:16px;margin-bottom:6px}
+.cat ul{list-style:none}
+.cat li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.cat li:first-child{border-top:0}
+.cat li small{display:block;color:var(--muted);font-size:12.5px}
+.cat li b{white-space:nowrap;font-weight:700}
+.note{margin-top:12px;font-size:13px;color:var(--muted)}
+.row-acts{display:grid;gap:10px;margin-top:18px;max-width:520px}
+
+/* steps */
+.steps{list-style:none;display:grid;gap:10px;margin-top:20px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:12px;background:var(--powder-2);color:var(--accent);display:grid;place-items:center;font:600 16px/1 var(--font-head)}
+.steps b{display:block;font-size:15px}
+.steps span{color:var(--text2);font-size:14px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;background:var(--surface2)}
+.gal figure{position:relative}
+.gal figcaption{position:absolute;left:8px;bottom:8px;font-size:11px;font-weight:600;background:rgba(36,27,31,.7);color:#fff;padding:3px 7px;border-radius:6px}
+
+/* reviews */
+.rev{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;margin-top:20px;display:grid;gap:14px}
+.rev .big{display:flex;align-items:baseline;gap:10px}
+.rev .big b{font:600 44px/1 var(--font-head);color:var(--accent)}
+.rev .big span{color:var(--text2);font-size:14px}
+
+/* contacts */
+.ct{display:grid;gap:14px;margin-top:20px}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--surface2);height:300px}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.cl{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:6px 16px}
+.cl a,.cl div{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none;font-size:15px}
+.cl > :first-child{border-top:0}
+.cl svg{width:20px;height:20px;color:var(--accent);flex:none}
+.cl small{display:block;color:var(--muted);font-size:12.5px}
+
+footer{padding:24px 0 96px;font-size:12.5px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}
+footer a{color:var(--text2)}
+
+/* sticky booking on phones */
+.stick{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:rgba(248,244,242,.96);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:8px}
+.stick .btn.ghost{width:var(--btn-h);padding:0}
+
+@media (min-width:760px){
+  :root{--pad:28px}
+  h2{font-size:34px}
+  nav{display:flex}
+  .hero .wrap{min-height:620px;padding-bottom:44px}
+  .hero .ph::after{background:linear-gradient(90deg,rgba(248,244,242,.95) 0%,rgba(248,244,242,.6) 50%,rgba(248,244,242,0) 80%)}
+  .hero .ph{background-position:70% 30%}
+  .hero h1{font-size:44px}
+  .hero .acts,.row-acts{grid-template-columns:auto auto;justify-content:start}
+  .hero .acts .btn,.row-acts .btn{width:auto;padding:0 26px}
+  section{padding:72px 0}
+  .cats{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .steps li{grid-template-columns:1fr;align-items:start}
+  .gal{grid-template-columns:repeat(4,1fr)}
+  .ct{grid-template-columns:1.4fr 1fr}
+  .map{height:100%;min-height:320px}
+  .rev{grid-template-columns:auto 1fr auto;align-items:center}
+  .stick{display:none}
+  footer{padding-bottom:28px}
+}
+@media (max-width:360px){.hero h1{font-size:26px}}
+</style>
+</head>
+<body>
+
+<div class="demo"><b>Демо-версия</b>демо-концепт, не официальный сайт · <a href="../">к предложению</a></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Dopamine<span>.</span>studio</a>
+    <nav><a href="#prices">Цены</a><a href="#how">Как проходит</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+    <a class="btn js-book" href="https://n1108761.yclients.ru/" target="_blank" rel="noopener">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="ph" role="img" aria-label="Уход за лицом (фото-пример)"></div>
+  <div class="wrap">
+    <span class="badge"><i></i>Демо-версия сайта</span>
+    <h1>Косметология и массаж на Притыцкого · <em>5.0 на Яндекс.Картах</em></h1>
+    <p class="sub">Минск, ул. Притыцкого 2к2, 1 этаж</p>
+    <div class="acts">
+      <a class="btn js-book" href="https://n1108761.yclients.ru/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Записаться онлайн</a>
+      <a class="btn ghost js-ask" href="../bot/"><svg class="ico" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg>Задать вопрос</a>
+    </div>
+    <div class="rate"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><span><b>5.0</b> · 245 оценок на Яндекс.Картах</span></div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <h2>Цены</h2>
+    <p class="sub">Цены «от», точные - в онлайн-записи.</p>
+    <!-- PRICES:BEGIN (генерируется из bot/config.json: python -m dopamine_bot.sync_public) -->
+    <div class="cats">
+      <div class="cat"><h3>Чистки и пилинги</h3><ul>
+        <li><span>Ультразвуковая чистка лица<small>~1 ч</small></span><b>от 50 BYN</b></li>
+        <li><span>Комбинированная чистка лица<small>~1 ч 30 мин</small></span><b>от 75 BYN</b></li>
+        <li><span>Поверхностный пилинг лица<small>~45 мин</small></span><b>от 60 BYN</b></li>
+        <li><span>Скраб-пилинг тела<small>~45 мин</small></span><b>от 55 BYN</b></li>
+      </ul></div>
+      <div class="cat"><h3>Уход и увлажнение</h3><ul>
+        <li><span>Увлажняющий уход для лица<small>~1 ч</small></span><b>от 65 BYN</b></li>
+        <li><span>Альгинатная маска<small>~30 мин</small></span><b>от 35 BYN</b></li>
+        <li><span>Увлажняющее обёртывание<small>~1 ч</small></span><b>от 70 BYN</b></li>
+      </ul></div>
+      <div class="cat"><h3>Массаж</h3><ul>
+        <li><span>Массаж лица<small>~40 мин</small></span><b>от 45 BYN</b></li>
+        <li><span>Массаж спины<small>~40 мин</small></span><b>от 40 BYN</b></li>
+        <li><span>Общий расслабляющий массаж<small>~1 ч 30 мин</small></span><b>от 85 BYN</b></li>
+      </ul></div>
+    </div>
+    <p class="note">Цены, длительность и интервалы курса примерные (демо). Точные - в онлайн-записи.</p>
+    <!-- PRICES:END -->
+    <div class="row-acts">
+      <a class="btn js-book" href="https://n1108761.yclients.ru/" target="_blank" rel="noopener">Выбрать время</a>
+      <a class="btn ghost js-ask" href="../bot/">Подобрать процедуру</a>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>Как проходит процедура</h2>
+    <p class="sub">Четыре шага, без звонков.</p>
+    <ol class="steps">
+      <li><div><b>Запись онлайн</b><span>Процедура и время в пару касаний.</span></div></li>
+      <li><div><b>Приходите</b><span>Притыцкого 2к2, 1 этаж.</span></div></li>
+      <li><div><b>Перед процедурой</b><span>Косметолог уточнит пожелания и противопоказания.</span></div></li>
+      <li><div><b>После</b><span>Напомним, когда пора на следующую.</span></div></li>
+    </ol>
+    <div class="gal">
+      <figure><img src="../img/mask.jpg" alt="Маска для лица" loading="lazy"><figcaption>фото-пример</figcaption></figure>
+      <figure><img src="../img/care.jpg" alt="Уход для лица" loading="lazy" style="object-position:50% 70%"><figcaption>фото-пример</figcaption></figure>
+      <figure><img src="../img/hero.jpg" alt="Массаж лица" loading="lazy" style="object-position:50% 25%"><figcaption>фото-пример</figcaption></figure>
+      <figure><img src="../img/oil.jpg" alt="Масло для массажа" loading="lazy"><figcaption>фото-пример</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>Отзывы</h2>
+    <div class="rev">
+      <div class="big"><b>5.0</b><span>245 оценок,<br>199 отзывов</span></div>
+      <p class="sub">Все отзывы - на Яндекс.Картах, без пересказов.</p>
+      <a class="btn ghost js-ymaps" href="#" target="_blank" rel="noopener">Читать отзывы на Яндекс.Картах</a>
+    </div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <h2>Контакты</h2>
+    <p class="sub">Минск, ул. Притыцкого 2к2, 1 этаж.</p>
+    <div class="ct">
+      <div class="map"><iframe title="Карта: Dopamine studio, Притыцкого 2к2" loading="lazy" src="https://yandex.ru/map-widget/v1/?text=%D0%9C%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D0%9F%D1%80%D0%B8%D1%82%D1%8B%D1%86%D0%BA%D0%BE%D0%B3%D0%BE%202%D0%BA2&amp;z=16"></iframe></div>
+      <div class="cl">
+        <a href="tel:+375296049394"><svg class="ico" viewBox="0 0 24 24"><path d="M5 4h3.5l1.5 4.5-2 1.3a10 10 0 0 0 6.2 6.2l1.3-2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4z"/></svg><span>+375 29 604-93-94<small>позвонить</small></span></a>
+        <a href="https://instagram.com/dopamine_st" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>@dopamine_st<small>Instagram</small></span></a>
+        <a class="js-ask" href="../bot/"><svg class="ico" viewBox="0 0 24 24"><path d="M21 3.5L10.5 13.5M21 3.5l-6.5 17-4-7-7-4z"/></svg><span>Бот-помощник<small>цены, подбор процедуры, вопрос администратору</small></span></a>
+        <a class="js-ymaps" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Маршрут<small>Яндекс.Карты</small></span></a>
+        <a class="js-book" href="https://n1108761.yclients.ru/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Онлайн-запись<small>YClients</small></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Демо-концепт, не официальный сайт · Дмитрий Гузерчук · <a href="https://guzerchuk.site" target="_blank" rel="noopener">guzerchuk.site</a></span>
+    <span>Фото: Wikimedia Commons, <a href="../img/CREDITS.txt" target="_blank" rel="noopener">авторы и лицензии</a></span>
+  </div>
+</footer>
+
+<div class="stick">
+  <a class="btn js-book" href="https://n1108761.yclients.ru/" target="_blank" rel="noopener">Записаться онлайн</a>
+  <a class="btn ghost js-ask" href="../bot/" aria-label="Задать вопрос"><svg class="ico" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg></a>
+</div>
+
+<script>
+(function(){
+  var YMAPS = "https://yandex.by/maps/?text=Dopamine%20studio%20%D0%9F%D1%80%D0%B8%D1%82%D1%8B%D1%86%D0%BA%D0%BE%D0%B3%D0%BE%202%D0%BA2%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA";
+  document.querySelectorAll('.js-book').forEach(function(a){ a.href = BOOKING_URL; });
+  document.querySelectorAll('.js-ask').forEach(function(a){ a.href = ASK_URL; if (/^https?:/.test(ASK_URL)){ a.target = '_blank'; a.rel = 'noopener'; } else a.target = '_top'; });
+  document.querySelectorAll('.js-ymaps').forEach(function(a){ a.href = YMAPS; });
+})();
+</script>
+</body>
+</html>

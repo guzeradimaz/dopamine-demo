@@ -1,0 +1,31 @@
+/* Shared design tokens for the Dopamine studio proposal, site, bot and Direct emulators: soft milk background with one raspberry accent. */
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap");
+
+:root{
+  --bg:#F8F4F2;          /* page */
+  --surface:#FFFFFF;     /* cards */
+  --surface2:#F3E9EA;    /* raised / inputs */
+  --line:#EADDDE;        /* hairlines */
+  --text:#241B1F;
+  --text2:#5B4B52;
+  --muted:#8E7E85;
+  --accent:#C8325F;      /* the single accent: raspberry */
+  --accent-ink:#FFFFFF;  /* text on accent */
+  --accent-2:#A9244D;    /* accent hover */
+  --powder:#F6DCE4;
+  --powder-2:#FBEFF3;
+  --ok:#3E9A6A;
+  --danger:#C0503F;
+  --r:14px;
+  --pad:16px;            /* side gutter on phones */
+  --btn-h:52px;          /* fixed button height */
+  --font-head:"Unbounded",system-ui,sans-serif;
+  --font:"Manrope",system-ui,sans-serif;
+}
+
+/* Buttons: fixed height, full width by default, no glow shadows. */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:var(--btn-h);
+  border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);
+  font:600 15px/1 var(--font);letter-spacing:.01em;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:disabled{background:#DCCDD1;color:#8E7E85;cursor:default}

@@ -1,0 +1,17 @@
+services:
+  dopamine-bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DB_PATH: /app/state/dopamine.db
+      HTTP_HOST: 0.0.0.0
+      HTTP_PORT: 8819
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./faq.json:/app/faq.json:ro
+      - dopamine-state:/app/state
+    ports:
+      - "127.0.0.1:8819:8819"   # наружу не светим; nginx: /demo/dopamine/api/ -> 127.0.0.1:8819/api/
+volumes:
+  dopamine-state:
